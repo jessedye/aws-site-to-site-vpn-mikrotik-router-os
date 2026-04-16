@@ -330,4 +330,4 @@ If empty, VPC subnets have no routes back to your LAN. Enable Route Propagation 
 
 ## License
 
-MIT — adjust as you prefer.
+MIT
